@@ -1,0 +1,19 @@
+{
+  "name": "instagram-dm-tool",
+  "version": "2.0.0",
+  "description": "Instagram DM otomasyon aracı — web arayüzlü, Railway uyumlu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "instagram-private-api": "^1.45.3",
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4",
+    "fs-extra": "^11.2.0",
+    "express-session": "^1.17.3"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
